@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Life: Character System",
+  "description": "An immersive AI-driven virtual character simulation with real-time chat, state-based evolution, and emotive image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI_CHAT", "IMAGE_GENERATION"]
+}
